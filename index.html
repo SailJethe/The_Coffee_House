@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="description" content="The Coffee House - Enjoy fresh coffee, delicious food and happy moments.">
+<meta name="keywords" content="Coffee Shop, Cafe, Coffee, Food, Mumbai">
+<meta name="author" content="The Coffee House">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/924/924514.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Coffee House</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="loader">
+    <h2>☕ The Coffee House</h2>
+    <p>Preparing your coffee...</p>
+</div>
+    <!-- Header -->
+    <header>
+        <header>
+    <h2>☕ The Coffee House</h2>
+
+    <button class="menu-toggle" id="menuToggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <h1>Welcome to The Coffee House</h1>
+
+        <p>Fresh Coffee, Delicious Food & Happy Moments.</p>
+
+        <a href="#menu" class="btn">Explore Our Menu</a>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Our Cafe</h2>
+
+        <p>
+            Welcome to The Coffee House!
+            Enjoy delicious coffee, tasty snacks
+            and a relaxing atmosphere with us.
+        </p>
+    </section>
+
+    <!-- Menu Section -->
+<section id="menu">
+
+    <h2>Our Special Menu</h2>
+    <p>Freshly prepared with love ❤️</p>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>₹120</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Cold Coffee">
+            <h3>Cold Coffee</h3>
+            <p>₹150</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500" alt="Sandwich">
+            <h3>Veg Sandwich</h3>
+            <p>₹100</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>₹130</p>
+        </div>
+
+    </div>
+</section>
+<!-- Customer Reviews -->
+<section id="reviews">
+
+    <h2>What Our Customers Say</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <h3>Rahul Sharma</h3>
+            <p class="stars">★★★★★</p>
+            <p>Amazing coffee and beautiful atmosphere!</p>
+        </div>
+
+        <div class="review-card">
+            <h3>Priya Patil</h3>
+            <p class="stars">★★★★★</p>
+            <p>Very delicious food and great service.</p>
+        </div>
+
+        <div class="review-card">
+            <h3>Amit More</h3>
+            <p class="stars">★★★★★</p>
+            <p>My favourite place to enjoy coffee.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- Table Booking Section -->
+
+<section id="booking">
+
+    <h2>Reserve Your Table</h2>
+
+    <p>Book your favourite table with us!</p>
+
+    <form id="bookingForm">
+
+        <input type="text" id="customerName"
+        placeholder="Your Name" required>
+
+        <input type="tel" id="customerPhone"
+        placeholder="Mobile Number" required>
+
+        <input type="date" id="bookingDate" required>
+
+        <input type="time" id="bookingTime" required>
+
+        <select id="guests" required>
+            <option value="">Select Guests</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4">4 People</option>
+            <option value="5">5 People</option>
+        </select>
+
+        <button type="submit">Book My Table</button>
+
+        <p id="bookingMessage"></p>
+
+    </form>
+
+</section>
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Contact Our Cafe</h2>
+
+    <p>We would love to hear from you!</p>
+
+    <form id="enquiryForm">
+
+        <input type="text" id="name"
+        placeholder="Enter Your Name">
+
+        <input type="email" id="email"
+        placeholder="Enter Your Email">
+
+        <input type="tel" id="phone"
+        placeholder="Enter Mobile Number">
+
+        <button type="submit">Submit Enquiry</button>
+
+        <p id="message"></p>
+
+    </form>
+
+</section>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 The Coffee House. All Rights Reserved.</p>
+        <div class="social-links">
+    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+    <a href="https://github.com/" target="_blank">GitHub</a>
+</div>
+    </footer>
+
+    <script src="script.js"></script>
+<button id="backToTop">↑</button>
+</body>
+</html>
